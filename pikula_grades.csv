@@ -1,0 +1,12 @@
+grade,description_es,weight,stage_typical
+g1,Colonizacion de la superficie de la piel por el hongo,1,0
+g2,Infeccion del foliculo piloso,2,1
+g3,Infeccion de glandula sebacea,2,1
+g4,Erosion en copa unica,6,1
+g5,Erosiones en copa multiples o confluentes,12,1
+g6,Ruptura de la membrana basal por el hongo,13,2
+g7,Invasion de espesor completo,19,2
+g8,Respuesta inflamatoria (neutrofilos),20,3
+g9,Necrosis cutanea,25,3
+g10,Infarto cutaneo,30,3
+g11,Secuestro fungico (indica curacion),-20,0
