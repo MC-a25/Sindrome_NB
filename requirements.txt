@@ -1,0 +1,18 @@
+# Núcleo
+numpy>=1.24
+pandas>=2.0
+
+# Deep learning (rama imagen + fusión)
+torch>=2.0
+torchvision>=0.15
+timm>=0.9            # CNNs preentrenadas (EfficientNet / DenseNet / ResNet) sin cabeza
+
+# Rama de texto clínico (opcional: BETO / BioClinicalBERT)
+transformers>=4.30
+
+# Imágenes y gráficas
+Pillow>=9.5
+matplotlib>=3.7
+
+# Tests
+pytest>=7.4
